@@ -16,7 +16,11 @@ vim.api.nvim_create_autocmd('TextYankPost', {
   desc = 'Highlight on yank',
   group = augroup 'highlight_yank',
   callback = function()
-    vim.hl.on_yank()
+    if vim.version().minor >= 13 then
+      vim.hl.hl_op { higroup = 'IncSearch', timeout = 150 }
+    else
+      vim.highlight.on_yank { higroup = 'IncSearch', timeout = 150 }
+    end
   end,
 })
 -- }}}

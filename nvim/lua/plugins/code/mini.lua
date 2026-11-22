@@ -164,7 +164,7 @@ return { -- Collection of various small independent plugins/modules
   end,
   -- stylua: ignore start
   keys = {
-    { '<leader>fm', '<cmd>lua MiniFiles.open()<cr>', desc = 'Mini Files' },
+    -- { '<leader>m', '<cmd>lua MiniFiles.open()<cr>', desc = 'Mini Files' },
     { '<leader>l', '<cmd>lua MiniFiles.open()<cr>', desc = 'Mini Files' },
     { '<leader>up', function() toggle_mini_pairs() end, desc = 'Toggle Mini Pairs'},
   },

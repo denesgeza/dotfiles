@@ -7,6 +7,11 @@ return {
         backend = 'zellij',
         enabled = true,
       },
+      tools = {
+        copilot = {
+          cmd = { 'copilot', '--model', 'fusion', '--fusion-tier', 'standard', '--banner' },
+        },
+      },
     },
   },
   -- stylua: ignore
