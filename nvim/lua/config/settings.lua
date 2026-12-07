@@ -30,7 +30,7 @@ local Settings = {
   statusline = {
     type = 'default', ---@type "default" | "floating"
     style = 'on', ---@type OnOff
-    separators = 'circle', ---@type SeparatorType
+    separators = 'slant', ---@type SeparatorType
   },
   neovide = {
     vfx_mode = 'torpedo', ---@type NeovideVfxMode
