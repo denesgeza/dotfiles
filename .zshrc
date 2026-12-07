@@ -14,7 +14,6 @@ export PATH="~/.local/bin:$PATH"
 export PATH="/usr/local/opt/node@24/bin:$PATH"
 export LDFLAGS="-L/usr/local/opt/node@24/lib"
 export CPPFLAGS="-I/usr/local/opt/node@24/include"
-
 # # Perl local::lib
 # # eval "$(perl -I$HOME/perl5/lib/perl5 -Mlocal::lib=$HOME/perl5)"
 
@@ -91,7 +90,7 @@ function y() {
 alias ..="cd .."
 alias ...="cd ../.."
 alias ~="cd ~"
-alias n="nvim" # Default nvim
+alias n="~/nvim-macos-x86_64/bin/nvim" # Default nvim
 alias lv="NVIM_APPNAME=lvim nvim" # LazyVim
 alias g="NVIM_APPNAME=gvim nvim" # Experimental version
 alias m="NVIM_APPNAME=nvim-minimax nvim" # Minimax
@@ -125,7 +124,3 @@ alias uvo="uv tree --outdated"
 alias uvp="uv pip list --outdated"
 alias zl="zellij"
 alias skim='/Applications/Skim.app/Contents/MacOS/Skim'
-
-# Added by Antigravity
-export PATH="/Users/geza/.antigravity/antigravity/bin:$PATH"
-export PATH="/usr/local/opt/llvm@21/bin:$PATH"
