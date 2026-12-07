@@ -21,7 +21,7 @@ require('blink.cmp').setup {
   completion = {
     menu = {
       -- winhighlight                                                   =  "Normal:Normal,FloatBorder:FloatBorder,CursorLine:PmenuSel,Search:None",
-      border = borders,
+      -- border = nil,
       -- Don't show the menu on cmdline or search
       auto_show = function(ctx)
         return ctx.mode ~= 'cmdline' or not vim.tbl_contains({ '/', '?' }, vim.fn.getcmdtype())
@@ -53,10 +53,6 @@ require('blink.cmp').setup {
     documentation = {
       auto_show = true,
       auto_show_delay_ms = 200,
-      window = {
-        -- winhighlight = "Normal:Pmenu,FloatBorder:FloatBorder,CursorLine:PmenuSel,Search:None",
-        border = borders,
-      },
     },
     ghost_text = { enabled = false },
     accept = {
@@ -79,7 +75,7 @@ require('blink.cmp').setup {
     },
     trigger = { show_in_snippet = false },
   },
-  signature = { enabled = true, window = { border = borders } },
+  signature = { enabled = true },
   -- snippets =  { preset=  "luasnip" },
   sources = {
     providers = {
