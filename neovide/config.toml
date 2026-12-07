@@ -12,8 +12,8 @@ frame = "buttonless"
 title-hidden = true
 
 tabs = true
-macos-native-tabs = true              # macOS only
-system-native-tabs = true
+macos-native-tabs = false             # macOS only
+system-native-tabs = false
 macos-pinned-hotkey = "cmd+ctrl+z"    # macOS only
 macos-switcher-hotkey = "cmd+ctrl+n"  # macOS only, requires macos-native-tabs = true
 macos-tab-prev-hotkey = "cmd+shift+[" # macOS only
