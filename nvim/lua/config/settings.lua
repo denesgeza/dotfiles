@@ -1,6 +1,6 @@
 ---@alias SeparatorType "block" | "slant" | "circle" | "triangle"
 ---@alias NeovideVfxMode "ripple" | "pixiedust" | "torpedo" | "wireframe" | "railgun"
----@alias ColorScheme "kanagawa" | "default" | "rose-pine" | "everforest" | "gruvbox-material" | "geza" | "koda"
+---@alias ColorScheme string
 ---@alias Background "dark" | "light" | "auto" | "unknown"
 ---@alias OnOff "on" | "off"
 ---@alias Icons "nvim-web-devicons" | "nvim-devicons" | "mini-icons"
@@ -8,12 +8,13 @@
 
 local background = require('config.functions').get_terminal_info().background
 local term = require('config.functions').get_terminal_info().terminal
+local omarchy_theme = require 'config.omarchy_theme'
 
 -- print(require('config.functions').get_terminal_info().background)
 -- print(vim.env.NVIM_KITTY_BG_COLOR)
 
 local Settings = {
-  colorscheme = 'geza', ---@type ColorScheme
+  colorscheme = omarchy_theme.colorscheme,
   background = background,
   transparency = false, ---@type boolean
   highlights = 'default', ---@type "default" | "on" | "off" -- "off" breaks statusline

@@ -12,8 +12,8 @@ local Manager = {
     ['trouble'] = { enabled = true },
     -- }}}
     -- Colorscheme {{{
-    ['everforest'] = { enabled = false },
-    ['kanagawa'] = { enabled = false },
+    ['everforest'] = { enabled = true },
+    ['kanagawa'] = { enabled = true },
     -- }}}
     -- Editor {{{
     ['dadbod'] = { enabled = false },

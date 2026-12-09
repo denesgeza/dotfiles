@@ -14,13 +14,17 @@ end
 local rtp = vim.opt.rtp
 rtp:prepend(lazypath)
 
+local omarchy_theme = require 'config.omarchy_theme'
+local plugins = {
+  { import = 'plugins.code' },
+  { import = 'plugins.colorscheme' },
+  { import = 'plugins.lang' },
+  { import = 'plugins.ui' },
+}
+vim.list_extend(plugins, omarchy_theme.plugins)
+
 require('lazy').setup {
-  spec = {
-    { import = 'plugins.code' },
-    { import = 'plugins.colorscheme' },
-    { import = 'plugins.lang' },
-    { import = 'plugins.ui' },
-  },
+  spec = plugins,
   defaults = {
     lazy = true, ---@type boolean
     version = false, ---@type false | "*"
