@@ -1,0 +1,10 @@
+(defcfg
+        process-unmapped-keys yes
+)
+
+(defsrc caps tab)
+
+(deflayer base
+        (tap-hold-press 200 200 caps lctl)
+        (tap-hold-press 200 200 tab (multi lctl lalt lshift lmet))
+)
