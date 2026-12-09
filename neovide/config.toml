@@ -5,10 +5,9 @@ vsync = true
 maximized = true
 srgb = true
 idle = true
-# neovim-bin = "/usr/local/bin/nvim"
-neovim-bin = "/Users/geza/nvim-macos-x86_64/bin/nvim"
+neovim-bin = "/usr/bin/nvim"
 # TYPE "TRANSPARENT" | "FULL" | "BUTTONLESS" | "NONE"
-frame = "buttonless"
+frame = "none"
 title-hidden = true
 
 tabs = true
@@ -29,7 +28,7 @@ default = [1, 6]
 18 = [3, 8]
 
 [font]
-size = 14
+size = 10
 hinting = "full"
 edging = "antialias"
 underline_offset = 6.0

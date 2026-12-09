@@ -1,7 +1,7 @@
 return {
-  -- "https://github.com/denesgeza/colorscheme",
-  dir = '~/Documents/GitHub/my-colorscheme/',
-  dev = true,
+  'denesgeza/colorscheme',
+  -- dir = '~/Documents/GitHub/my-colorscheme/',
+  dev = false,
   enabled = true,
   name = 'geza',
   lazy = false,
