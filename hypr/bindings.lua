@@ -24,8 +24,8 @@ o.rebind("SUPER + SHIFT + CTRL + ALT + l", "Focus on right window", hl.dsp.focus
 o.rebind("SUPER + SHIFT + CTRL + ALT + k", "Focus on above window", hl.dsp.focus({ direction = "u" }))
 o.rebind("SUPER + SHIFT + CTRL + ALT + j", "Focus on below window", hl.dsp.focus({ direction = "d" }))
 
-o.bind("SUPER + F", "Full screen", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
-o.bind("SUPER + ALT + F", "Full width", hl.dsp.window.fullscreen({ mode = "maximized" }))
+o.rebind("SUPER + SHIFT + CTRL + ALT + F", "Full screen", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
+o.rebind("SUPER + SHIFT + CTRL + ALT + M", "Maximize", hl.dsp.window.fullscreen({ mode = "maximized" }))
 
 -- Each monitor has workspaces 1-10 of its own; see default/hypr/monitor-workspaces.lua.
 for workspace = 1, 10 do
@@ -44,7 +44,10 @@ for workspace = 1, 10 do
 end
 
 -- Disable a default binding without replacing it.
--- hl.unbind("SUPER + SHIFT + B")
+hl.unbind("SUPER + F")
+hl.unbind("SUPER + ALT + F")
+hl.unbind("SUPER + CTRL + F")
+hl.unbind("SUPER + CTRL + ALT + F")
 
 -- Logitech MX Keys examples:
 -- o.bind("SUPER + H", nil, "voxtype record toggle")

@@ -13,8 +13,8 @@ hl.config({
 		--     kb_variant = "intl",
 		--
 		-- Change speed of keyboard repeat.
-		repeat_rate = 20,
-		repeat_delay = 250,
+		repeat_rate = 10,
+		repeat_delay = 150,
 		--
 		--     -- Start with numlock on by default.
 		--     numlock_by_default = true,
