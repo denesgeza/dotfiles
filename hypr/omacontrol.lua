@@ -3,15 +3,21 @@
 -- to hand that setting back to your own config.
 
 hl.config({
-	general = {
-		layout = "dwindle",
-	},
+  decoration = {
+    blur = {
+      enabled = false,
+    },
+    dim_strength = 0.05,
+    shadow = {
+      range = 2,
+      scale = 0.59,
+    },
+  },
 })
 
 hl.config({
-	decoration = {
-		shadow = {
-			enabled = true,
-		},
-	},
+  general = {
+    layout = "dwindle",
+  },
 })
+

@@ -24,7 +24,7 @@
 
 -- Keep a monitor off, such as the phantom output an Apple 6K XDR can show.
 -- NOTE: Macbook internal monitor
-hl.monitor({ output = "eDP-1", disabled = true })
+-- hl.monitor({ output = "eDP-1", disabled = true })
 
 -- Run a mode the panel doesn't offer: a resolution below 1080p or of another
 -- shape, a fast rate at a resolution other than the current one, or a scale
