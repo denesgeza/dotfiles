@@ -91,7 +91,7 @@ return {
           priority = 1,
           enabled = Settings.snacks.indent.enabled, -- enable indent guides
           char = '┆',
-          only_scope = false, -- only show indent guides of the scope
+          only_scope = true, -- only show indent guides of the scope
           only_current = true, -- only show indent guides in the current window
           hl = 'Comment', ---@type string|string[] hl groups for indent guides
           -- can be a list of hl groups to cycle through

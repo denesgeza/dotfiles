@@ -333,6 +333,7 @@ function M.set_highlights()
     vim.cmd 'hi clear'
   elseif Settings.highlights == 'default' then
   end
+  require('config.terminal_background').apply()
 end
 -- }}}
 -- {{{ Foldexpression

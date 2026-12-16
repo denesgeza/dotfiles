@@ -21,7 +21,37 @@ local plugins = {
   { import = 'plugins.lang' },
   { import = 'plugins.ui' },
 }
-vim.list_extend(plugins, omarchy_theme.plugins)
+local theme_plugins = {
+  ['omacom/aether.nvim'] = 'aether',
+  ['ficcdaf/ashen.nvim'] = 'ashen',
+  ['catppuccin/nvim'] = 'catppuccin',
+  ['neanias/everforest-nvim'] = 'everforest-omarchy',
+  ['kepano/flexoki-neovim'] = 'flexoki',
+  ['ellisonleao/gruvbox.nvim'] = 'gruvbox',
+  ['bjarneo/hackerman.nvim'] = 'hackerman',
+  ['rebelot/kanagawa.nvim'] = 'kanagawa',
+  ['omacom-io/lumon.nvim'] = 'lumon',
+  ['tahayvr/matteblack.nvim'] = 'matteblack',
+  ['EdenEast/nightfox.nvim'] = 'nightfox',
+  ['OldJobobo/retro-82.nvim'] = 'retro',
+  ['rose-pine/neovim'] = 'rose-pine',
+  ['folke/tokyonight.nvim'] = 'tokyonight',
+}
+
+for _, spec in ipairs(omarchy_theme.plugins) do
+  local key = theme_plugins[spec[1]]
+  if key and not Enabled(key) then
+    Settings.colorscheme = 'default'
+    vim.notify(('Omarchy theme plugin %s is disabled; using default colorscheme'):format(key), vim.log.levels.WARN)
+  else
+    if spec[1] == 'omacom/aether.nvim' then
+      spec.name = 'aether.nvim'
+    elseif spec[1] == 'bjarneo/hackerman.nvim' then
+      spec.dependencies = { { 'bjarneo/aether.nvim', name = 'hackerman-aether' } }
+    end
+    plugins[#plugins + 1] = spec
+  end
+end
 
 require('lazy').setup {
   spec = plugins,
@@ -30,7 +60,7 @@ require('lazy').setup {
     version = false, ---@type false | "*"
   },
   dev = {
-    path = '~/Documents/GitHub/',
+    path = '~/Projects/',
     patterns = {},
     fallback = false,
   },

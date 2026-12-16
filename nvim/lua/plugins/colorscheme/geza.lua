@@ -4,7 +4,6 @@ return {
   dev = false,
   enabled = true,
   name = 'geza',
-  lazy = false,
   priority = 1000,
   opts = {
     variant = 'auto',
