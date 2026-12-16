@@ -1,0 +1,23 @@
+# Use the terminal's theme palette for foreground-only highlighting.
+ble-color-setface syntax_expr fg=4
+ble-color-setface syntax_error fg=9,bold
+ble-color-setface syntax_varname fg=3
+ble-color-setface syntax_history_expansion fg=3
+ble-color-setface syntax_function_name fg=5,bold
+ble-color-setface syntax_comment fg=8
+ble-color-setface syntax_glob fg=13,bold
+ble-color-setface syntax_brace fg=6,bold
+ble-color-setface syntax_document fg=3
+ble-color-setface syntax_document_begin fg=3,bold
+ble-color-setface command_function fg=5
+ble-color-setface command_directory fg=4,underline
+ble-color-setface filename_directory underline,fg=4
+ble-color-setface filename_directory_sticky underline,fg=4
+ble-color-setface filename_orphan underline,fg=9
+ble-color-setface filename_setuid underline,fg=3
+ble-color-setface filename_setgid underline,fg=11
+ble-color-setface filename_socket underline,fg=cyan
+ble-color-setface filename_pipe underline,fg=lime
+ble-color-setface filename_character underline,fg=white
+ble-color-setface filename_block underline,fg=yellow
+ble-color-setface auto_complete fg=8
