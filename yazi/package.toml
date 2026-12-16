@@ -1,0 +1,7 @@
+[[plugin.deps]]
+use = "HeyBlack233/zoxide-auto-add"
+rev = "f4f30a6"
+hash = "ca736093b03d0106c450610ad072ff70"
+
+[flavor]
+deps = []
