@@ -25,7 +25,27 @@ return {
           return 'python'
         end,
       },
-      picker = {},
+      picker = {
+        sources = {
+          explorer = {
+            win = {
+              list = {
+                on_buf = function(win)
+                  for _, picker in ipairs(Snacks.picker.get { source = 'explorer', tab = false }) do
+                    if picker.list.win == win then
+                      -- Layout updates restore these saved window options.
+                      local base = picker.layout.win_opts.list.wo
+                      base.winhighlight = Snacks.util.winhl(base.winhighlight, { NormalFloat = 'Normal' })
+                      win.opts.wo.winhighlight = Snacks.util.winhl(win.opts.wo.winhighlight, { NormalFloat = 'Normal' })
+                      break
+                    end
+                  end
+                end,
+              },
+            },
+          },
+        },
+      },
       input = {
         enabled = Settings.snacks.input,
         -- use snacks input for all input prompts
