@@ -15,17 +15,17 @@ return {
   dependencies = { 'MeanderingProgrammer/render-markdown.nvim' },
   opts = {
     legacy_commands = false,
-    dir = '~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Personal',
+    dir = '/home/geza/Documents/Obsidian/Personal',
     workspaces = {
       {
         name = 'personal',
-        path = '~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Personal',
+        path = '/home/geza/Documents/Obsidian/Personal',
       },
     },
     daily_notes = {
       folder = 'notes/daily',
       date_format = '%Y-%m-%d',
-      template = '~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Personal/notes/templates/note.md',
+      template = '/home/geza/Documents/Obsidian/Personal/notes/templates/note.md',
       default_tags = { 'dailies' },
     },
     completion = {
@@ -34,7 +34,7 @@ return {
       min_chars = 2,
     },
     picker = {
-      name = 'snacks.pick', ---@type "telescope.nvim" | "fzf-lua" | "mini.pick" | "snacks.pick"
+      name = 'snacks.picker', ---@type "telescope.nvim" | "fzf-lua" | "mini.pick" | "snacks.picker"
     },
     notes_subdir = 'notes/inbox',
     new_notes_location = 'notes_subdir',
@@ -95,7 +95,7 @@ return {
     -- KEEP: move file from  inbox to processed folder
     {
       '<leader>ok',
-      ":!mv '%:p' /Users/geza/library/Mobile\\ Documents/iCloud~md~obsidian/Documents/Personal/notes/processed<cr>:bd<cr>",
+      ":!mv '%:p' /home/geza/Documents/Personal/Obsidian/notes/processed<cr>:bd<cr>",
       desc = 'Process inbox',
     },
     -- delete file in current buffer
@@ -104,7 +104,7 @@ return {
     {
       '<leader>og',
       function()
-        Snacks.picker.files { cwd = '~/Library/Mobile Documents/iCloud~md~obsidian/Documents/' }
+        Snacks.picker.files { cwd = '/home/geza/Documents/Obsidian/Personal/' }
       end,
       desc = 'Find notes',
     },
