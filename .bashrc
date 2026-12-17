@@ -15,10 +15,10 @@ source "$OMARCHY_PATH/default/bash/rc"
 
 # ble.sh evaluates only the first entry of an array-valued PROMPT_COMMAND.
 if declare -F ble-attach >/dev/null && [[ $(declare -p PROMPT_COMMAND 2>/dev/null) == "declare -a "* ]]; then
-  printf -v _prompt_commands '%s\n' "${PROMPT_COMMAND[@]}"
-  unset PROMPT_COMMAND
-  PROMPT_COMMAND=$_prompt_commands
-  unset _prompt_commands
+        printf -v _prompt_commands '%s\n' "${PROMPT_COMMAND[@]}"
+        unset PROMPT_COMMAND
+        PROMPT_COMMAND=$_prompt_commands
+        unset _prompt_commands
 fi
 
 # Make an alias for invoking commands you use constantly
@@ -33,6 +33,7 @@ alias bs='source ~/.bashrc'
 alias dot="cd $HOME/Projects/dotfiles"
 
 # Python virtual environment management
+alias web="cd $HOME/Projects/website-django/"
 alias rs="source .venv/bin/activate && python manage.py runserver"
 alias mm="python manage.py makemigrations"
 alias mp="python manage.py migrate"
@@ -41,7 +42,7 @@ alias nr="npm run"
 # some more ls aliases
 alias l='eza -al --icons'
 alias ll='ls -alF'
-alias la='ls -A'
+alias la='ls -a'
 alias l='ls -CF'
 alias ..='cd ..'
 alias x="exit"
