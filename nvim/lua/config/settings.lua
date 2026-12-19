@@ -10,9 +10,6 @@ local background = require('config.functions').get_terminal_info().background
 local term = require('config.functions').get_terminal_info().terminal
 local omarchy_theme = require 'config.omarchy_theme'
 
--- print(require('config.functions').get_terminal_info().background)
--- print(vim.env.NVIM_KITTY_BG_COLOR)
-
 local Settings = {
   colorscheme = omarchy_theme.colorscheme,
   background = background,
@@ -28,6 +25,7 @@ local Settings = {
   AI = true, ---@type boolean
   ai_cmp = false, ---@type boolean
   surround = 'nvim-surround', ---@type "nvim-surround" | "mini-surround"
+  statuscolumn = 'snacks', ---@type "snacks" | "mini"
   statusline = {
     type = 'default', ---@type "default" | "floating"
     style = 'on', ---@type OnOff
@@ -50,7 +48,6 @@ local Settings = {
     rename = true,
     bufdelete = true,
     scroll = term == 'ghostty',
-    statuscolumn = true,
     quickfile = true,
     terminal = true,
     words = true,

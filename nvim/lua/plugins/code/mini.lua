@@ -68,6 +68,16 @@ return { -- Collection of various small independent plugins/modules
       require('mini.ai').setup()
       require('mini.files').setup()
       require('mini.hipatterns').setup()
+      if Settings.statuscolumn == 'mini' then
+        require('mini.statuscolumn').setup {
+          -- Statuscolumn content as functions that return statusline-like string
+          -- content = {
+          --   active = nil, -- Content of an active window
+          --   inactive = nil, -- Content of an inactive window
+          -- },
+          -- dim_inactive = true, -- Whether to dim column content in inactive windows
+        }
+      end
       if not Enabled 'nvim-surround' then
         -- Examples:
         --  - va)  - [V]isually select [A]round [)]paren

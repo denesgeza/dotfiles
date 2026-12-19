@@ -168,7 +168,7 @@ return {
       scroll = { enabled = Settings.snacks.scroll },
       ---@type.snacks.statuscolumn.Config
       statuscolumn = {
-        enabled = Settings.snacks.statuscolumn,
+        enabled = Settings.statuscolumn == 'snacks',
         left = { 'mark', 'sign' }, -- priority of signs on the left (high to low)
         right = { 'fold', 'git' }, -- priority of signs on the right (high to low)
         folds = {
