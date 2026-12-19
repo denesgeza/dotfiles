@@ -4,17 +4,19 @@
 -- Find its class with: hyprctl clients
 -- o.transparent_window("my-app")
 -- o.transparent_window("my-app", "0.9 0.85") -- Custom active/inactive opacity.
+o.transparent_window("chromium", "0.9 0.9")
+o.transparent_window("zen", "0.9 0.9")
 
 -- https://wiki.hypr.land/Configuring/Basics/Variables/#general
 hl.config({
 	general = {
 		-- No gaps between windows or borders.
-		gaps_in = 2,
+		gaps_in = 0,
 		gaps_out = 2,
 		border_size = 2,
 
 		-- Change to niri-like side-scrolling layout.
-		layout = "dwindle", ---@type "scrolling" | "dwindle" | "monocle" | "master" | "floating" | "custom"
+		layout = "scrolling", ---@type "scrolling" | "dwindle" | "monocle" | "master" | "floating" | "custom"
 	},
 })
 
@@ -22,7 +24,7 @@ hl.config({
 hl.config({
 	decoration = {
 		-- Use round window corners.
-		rounding = 8,
+		rounding = 12,
 
 		-- Dim unfocused windows (0.0 = no dim, 1.0 = fully dimmed).
 		dim_inactive = true,
@@ -47,9 +49,15 @@ hl.config({
 -- })
 
 -- https://wiki.hypr.land/Configuring/Layouts/Scrolling-Layout/
--- hl.config({
---   scrolling = {
---     -- See only one column per screen instead of two.
---     column_width = 0.97,
---   },
--- })
+hl.config({
+	dwindle = {
+		force_split = 0, ---@type 0 | 1 | 2 -- 0 = follows moouse, 1 = always split left, 2 = always split right ot bottom
+	},
+	scrolling = {
+		-- See only one column per screen instead of two.
+		column_width = 0.97, ---@type number -- 0.0 to 1.0, where 1.0 is the full screen width
+		fullscreen_on_one_column = true, ---@type boolean
+		follow_focus = 1, ---@type 1 | 2
+		direction = "right", ---@type "right" | "left" | "up" | "down"
+	},
+})
