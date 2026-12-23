@@ -1,3 +1,7 @@
+-- BEGIN hyprmoncfg wake settings
+-- Shared with Omarchy while hyprmoncfg manages displays.
+hl.monitor({ output = "eDP-1", mode = "preferred", position = "1865x1350", scale = 1.6 })
+-- END hyprmoncfg wake settings
 -- Scale, resolution and arrangement are set from the monitor panel in the top
 -- bar, as are refresh rate and rotation, and saved for each monitor in
 -- ~/.local/state/omarchy/monitors/settings. This file is for what the panel
@@ -25,6 +29,7 @@
 -- Keep a monitor off, such as the phantom output an Apple 6K XDR can show.
 -- NOTE: Macbook internal monitor
 -- hl.monitor({ output = "eDP-1", disabled = true })
+-- hl.monitor({ output = "DP-6", disabled = true })
 
 -- Run a mode the panel doesn't offer: a resolution below 1080p or of another
 -- shape, a fast rate at a resolution other than the current one, or a scale

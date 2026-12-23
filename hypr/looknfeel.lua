@@ -11,8 +11,8 @@ o.transparent_window("zen", "0.9 0.9")
 hl.config({
 	general = {
 		-- No gaps between windows or borders.
-		gaps_in = 0,
-		gaps_out = 2,
+		gaps_in = 2, -- inner
+		gaps_out = 2, -- outer
 		border_size = 2,
 
 		-- Change to niri-like side-scrolling layout.
@@ -24,7 +24,7 @@ hl.config({
 hl.config({
 	decoration = {
 		-- Use round window corners.
-		rounding = 12,
+		rounding = 0,
 
 		-- Dim unfocused windows (0.0 = no dim, 1.0 = fully dimmed).
 		dim_inactive = true,
