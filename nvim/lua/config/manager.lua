@@ -6,7 +6,7 @@ local Manager = {
     -- Coding {{{
     ['blink'] = { enabled = Settings.completion == 'blink' },
     ['blink-copilot'] = { enabled = false },
-    ['codecompanion'] = { enabled = true },
+    ['codecompanion'] = { enabled = false },
     ['copilot-chat'] = { enabled = false },
     ['conform'] = { enabled = true },
     ['trouble'] = { enabled = true },
