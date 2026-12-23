@@ -24,7 +24,15 @@ fi
 # Make an alias for invoking commands you use constantly
 alias n="nvim"
 alias lg="lazygit"
-alias y="yazi"
+function y() {
+  local tmp cwd
+  tmp="$(mktemp -t yazi-cwd.XXXXXX)" || return
+  yazi "$@" --cwd-file="$tmp"
+  if cwd="$(cat -- "$tmp")" && [[ -n "$cwd" && "$cwd" != "$PWD" ]]; then
+    cd -- "$cwd"
+  fi
+  rm -f -- "$tmp"
+}
 
 alias bsh='nvim ~/.bashrc'
 alias bs='source ~/.bashrc'
@@ -46,3 +54,4 @@ alias la='ls -a'
 alias l='ls -CF'
 alias ..='cd ..'
 alias x="exit"
+. "$HOME/.cargo/env"
