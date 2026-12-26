@@ -9,7 +9,7 @@ local Manager = {
     ['codecompanion'] = { enabled = false },
     ['copilot-chat'] = { enabled = false },
     ['conform'] = { enabled = true },
-    ['trouble'] = { enabled = true },
+    ['trouble'] = { enabled = false },
     -- }}}
     -- Colorscheme {{{
     -- Generated themes: Anduril Bluechip, Ethereal, Jade Horse, Last Horizon,

@@ -416,12 +416,12 @@ local function get_updates()
 end
 -- }}}
 -- Format {{{
-local function format_active()
-  if vim.b.autoformat or vim.g.autoformat then
-    return vim.tbl_extend('force', section_b_right, { side = 'right', no_before = false, no_after = false })
-  end
-  return vim.tbl_extend('force', section_warn, { side = 'right', no_before = false, no_after = false })
-end
+-- local function format_active()
+--   if vim.b.autoformat or vim.g.autoformat then
+--     return vim.tbl_extend('force', section_b_right, { side = 'right', no_before = false, no_after = false })
+--   end
+--   return vim.tbl_extend('force', section_warn, { side = 'right', no_before = false, no_after = false })
+-- end
 -- }}}
 -- Filetype {{{
 local filetype_icon_cache = {}

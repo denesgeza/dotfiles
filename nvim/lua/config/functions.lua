@@ -296,12 +296,12 @@ function M.set_statusline()
   if Settings.statusline.type == 'floating' then
     require 'settings.float_statusline'
   else
-    if Settings.statusline.style == 'on' then
+    if Settings.statusline.on then
       require 'settings.statusline'
       vim.opt.laststatus = 0
       vim.opt.cmdheight = 1
       vim.opt.showmode = false
-    elseif Settings.statusline.style == 'off' then
+    else
       vim.opt.laststatus = 0 -- Switch to 1 to show diagnostics in cmdline
       vim.opt.cmdheight = 1
       vim.opt.showmode = true
@@ -372,13 +372,21 @@ function M.setup_neovim()
       require('vim._core.ui2').enable {
         enable = true, -- Whether to enable or disable the UI.
         msg = { -- Options related to the message module.
-          ---@type 'cmd'|'msg' Where to place regular messages, either in the
-          ---cmdline or in a separate ephemeral message window.
-          target = 'msg',
-          timeout = 10000, -- Time a message is visible in the message window.
-          --  To see the full message, the g< command can be used.
+          ---@type string|table<string, 'cmd'|'msg'|'pager'> Default message target
+          ---or table mapping |ui-messages| kinds, triggers and IDs to a target.
+          ---Table keys are Lua patterns matching the start of the message ID. 'default'
+          ---mapping applies to any omitted kind: { default = 'cmd', progress = 'msg' }.
+          targets = 'msg',
+          dialog = { -- Options related to dialog window.
+            height = 0.5, -- Maximum height.
+          },
+          msg = { -- Options related to msg window.
+            height = 0.5, -- Maximum height.
+          },
+          pager = { -- Options related to message window.
+            height = 0.999, -- Maximum height.
+          },
         },
-        cmd = { timeout = 10000 },
       }
     end
     if vim.g.neovide then

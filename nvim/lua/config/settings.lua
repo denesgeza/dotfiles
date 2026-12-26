@@ -20,7 +20,7 @@ local Settings = {
   picker = 'snacks', ---@type Picker
   completion = 'blink', ---@type "blink" | "native"
   snippets_engine = 'luasnip', ---@type "luasnip" | "native"
-  notifications = 'fidget', ---@type "off" | "snacks" | "fidget"
+  notifications = 'off', ---@type "off" | "snacks" | "fidget"
   keyboard = 'qwerty', ---@type "qwerty" | "colemak"
   AI = true, ---@type boolean
   ai_cmp = false, ---@type boolean
@@ -28,8 +28,8 @@ local Settings = {
   statuscolumn = 'snacks', ---@type "snacks" | "mini"
   statusline = {
     type = 'default', ---@type "default" | "floating"
-    style = 'on', ---@type OnOff
-    separators = 'slant', ---@type SeparatorType
+    on = true, ---@type boolean
+    separators = 'circle', ---@type SeparatorType
   },
   neovide = {
     vfx_mode = 'torpedo', ---@type NeovideVfxMode
@@ -51,7 +51,7 @@ local Settings = {
     quickfile = true,
     terminal = true,
     words = true,
-    image = false,
+    image = true,
   },
 }
 
