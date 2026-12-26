@@ -24,14 +24,16 @@ fi
 # Make an alias for invoking commands you use constantly
 alias n="nvim"
 alias lg="lazygit"
+
+# Yazi
 function y() {
-  local tmp cwd
-  tmp="$(mktemp -t yazi-cwd.XXXXXX)" || return
-  yazi "$@" --cwd-file="$tmp"
-  if cwd="$(cat -- "$tmp")" && [[ -n "$cwd" && "$cwd" != "$PWD" ]]; then
-    cd -- "$cwd"
-  fi
-  rm -f -- "$tmp"
+        local tmp cwd
+        tmp="$(mktemp -t yazi-cwd.XXXXXX)" || return
+        yazi "$@" --cwd-file="$tmp"
+        if cwd="$(cat -- "$tmp")" && [[ -n "$cwd" && "$cwd" != "$PWD" ]]; then
+                cd -- "$cwd"
+        fi
+        rm -f -- "$tmp"
 }
 
 alias bsh='nvim ~/.bashrc'
@@ -42,10 +44,14 @@ alias dot="cd $HOME/Projects/dotfiles"
 
 # Python virtual environment management
 alias web="cd $HOME/Projects/website-django/"
+alias act="source .venv/bin/activate"
 alias rs="source .venv/bin/activate && python manage.py runserver"
 alias mm="python manage.py makemigrations"
 alias mp="python manage.py migrate"
 alias nr="npm run"
+
+alias uvo="uv tree --outdated"
+alias uvp="uv pip list --outdated"
 
 # some more ls aliases
 alias l='eza -al --icons'
