@@ -7,7 +7,10 @@ hl.config({
     blur = {
       enabled = false,
     },
-    dim_strength = 0.05,
+    dim_around = 0.11,
+    dim_special = 0,
+    dim_strength = 0.07,
+    rounding = 12,
     shadow = {
       range = 2,
       scale = 0.59,
@@ -19,5 +22,26 @@ hl.config({
   general = {
     layout = "dwindle",
   },
+})
+
+
+-- Applications bound to a workspace, from the Workspaces page.
+o.window("chrome-outlook.office.com__mail_-Default", { workspace = "5" })
+
+-- Workspaces set up from the Workspaces page.
+hl.monitor({
+  output = "desc:LG Electronics LG HDR 4K 0x0004C879",
+  mode = "3840x2160@60.00",
+  scale = 1.6,
+  transform = 0,
+  vrr = 1,
+})
+
+hl.monitor({
+  output = "desc:LG Electronics LG HDR 4K 0x00066BC2",
+  mode = "3840x2160@60.00",
+  scale = 1.6,
+  transform = 0,
+  vrr = 1,
 })
 

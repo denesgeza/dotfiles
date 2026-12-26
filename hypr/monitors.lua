@@ -1,7 +1,3 @@
--- BEGIN hyprmoncfg wake settings
--- Shared with Omarchy while hyprmoncfg manages displays.
-hl.monitor({ output = "eDP-1", mode = "preferred", position = "1865x1350", scale = 1.6 })
--- END hyprmoncfg wake settings
 -- Scale, resolution and arrangement are set from the monitor panel in the top
 -- bar, as are refresh rate and rotation, and saved for each monitor in
 -- ~/.local/state/omarchy/monitors/settings. This file is for what the panel

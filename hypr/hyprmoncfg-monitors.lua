@@ -12,7 +12,7 @@ end
 
 hl.monitor({
   output = "desc:LG Electronics LG HDR 4K 0x0004C879",
-  mode = "3840x2160@30.00",
+  mode = "3840x2160@60.00",
   position = "0x0",
   scale = 1.6,
   vrr = 0,
@@ -23,7 +23,7 @@ hl.monitor({
 
 hl.monitor({
   output = "desc:LG Electronics LG HDR 4K 0x00066BC2",
-  mode = "3840x2160@30.00",
+  mode = "3840x2160@60.00",
   position = "2400x0",
   scale = 1.6,
   vrr = 0,

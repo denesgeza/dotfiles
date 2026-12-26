@@ -25,27 +25,27 @@ hl.config({
 		--     -- Turn off mouse acceleration (default: adaptive).
 		--     accel_profile = "flat",
 		--
-		--     touchpad = {
-		--       -- Use natural (inverse) scrolling.
-		--       natural_scroll = true,
-		--
-		--       -- Use two-finger clicks for right-click instead of lower-right corner.
-		--       clickfinger_behavior = true,
-		--
-		--       -- Control the speed of your scrolling.
-		--       scroll_factor = 0.4,
-		--
-		--       -- Enable the touchpad while typing.
-		--       disable_while_typing = false,
-		--
-		--       -- Left-click-and-drag with three fingers. Turn off Omarchy's
-		--       -- three-finger gestures with omarchy_default_gestures = false first.
-		--       drag_3fg = 1,
-		--
-		--       -- Make taps only click: a tap followed by a touch-and-move no longer
-		--       -- starts a drag or a text selection.
-		--       tap_and_drag = false,
-		--     },
+		touchpad = {
+			--       -- Use natural (inverse) scrolling.
+			--       natural_scroll = true,
+			--
+			--       -- Use two-finger clicks for right-click instead of lower-right corner.
+			clickfinger_behavior = true,
+			--
+			--       -- Control the speed of your scrolling.
+			--       scroll_factor = 0.4,
+			--
+			--       -- Enable the touchpad while typing.
+			disable_while_typing = false,
+			--
+			--       -- Left-click-and-drag with three fingers. Turn off Omarchy's
+			--       -- three-finger gestures with omarchy_default_gestures = false first.
+			drag_3fg = 1,
+			--
+			--       -- Make taps only click: a tap followed by a touch-and-move no longer
+			--       -- starts a drag or a text selection.
+			--       tap_and_drag = false,
+		},
 	},
 })
 
